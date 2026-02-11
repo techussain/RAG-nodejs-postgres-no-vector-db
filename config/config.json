@@ -1,0 +1,29 @@
+{
+  "development": {
+    "username": "postgres_user",
+    "password": "Admin@123",
+    "database": "realtime_rag",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "dialect": "postgres",
+    "logging": false
+  },
+  "test": {
+    "username": "postgres_user",
+    "password": "Admin@123",
+    "database": "realtime_rag_test",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "dialect": "postgres",
+    "logging": false
+  },
+  "production": {
+    "username": "postgres_user",
+    "password": "Admin@123",
+    "database": "realtime_rag",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "dialect": "postgres",
+    "logging": false
+  }
+}
